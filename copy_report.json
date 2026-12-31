@@ -1,7 +1,15 @@
 {
- "ok": 80,
+ "ok": 72,
  "total": 66,
  "missing": [
-  "trk-disc-on-kid-001-04  (editor file not found: G:\\האחסון שלי\\TMP\\DISC ON KID\\בוקר\\5SUNO\\APPROVED\\DISC ON KID – V02 – יום של הפתעות (יגן).mp3)"
+  "trk-disc-on-kid-001-04  (editor file not found: G:\\האחסון שלי\\TMP\\DISC ON KID\\בוקר\\5SUNO\\APPROVED\\DISC ON KID – V02 – יום של הפתעות (יגן).mp3)",
+  "trk-bible-001-01  (editor file not found: G:\\האחסון שלי\\TMP\\MY SONGS\\תנך\\אדם וחוה\\5SUNO\\APPROVED\\אדם וחווה - VER 04.mp3)",
+  "trk-bible-001-02  (editor file not found: G:\\האחסון שלי\\TMP\\MY SONGS\\תנך\\תיבת נוח\\5SUNO\\APPROVED\\תנ״ך מחוייך – V01 – תיבת נוח.mp3)",
+  "trk-bible-001-03  (editor file not found: G:\\האחסון שלי\\TMP\\MY SONGS\\תנך\\אברהם\\5SUNO\\APPROVED\\אברהם אבינו_HE_TAMIR_V01.mp3)",
+  "trk-bible-001-04  (editor file not found: G:\\האחסון שלי\\TMP\\MY SONGS\\תנך\\יוסף בעל החלומות\\5SUNO\\APPROVED\\תנ״ך מחוייך – V01 – יוסף בעל החלומות.mp3)",
+  "trk-bible-001-05  (editor file not found: G:\\האחסון שלי\\TMP\\MY SONGS\\תנך\\בת פרעה\\5SUNO\\APPROVED\\בת פרעה_HE_TAMIR_V01.mp3)",
+  "trk-bible-001-07  (editor file not found: G:\\האחסון שלי\\TMP\\MY SONGS\\תנך\\שמשון\\5SUNO\\APPROVED\\שמשון שנות 60.mp3)",
+  "trk-bible-001-08  (editor file not found: G:\\האחסון שלי\\TMP\\MY SONGS\\תנך\\בשיעור תנך\\5SUNO\\APPROVED\\בשיעור תנ״ך_HE_TAMIR_V01.mp3)",
+  "trk-bible-001-09  (editor file not found: G:\\האחסון שלי\\TMP\\MY SONGS\\תנך\\אין משיחים\\5SUNO\\APPROVED\\אין משיחים בשעת הסעודה_HE_TAMIR_V01.mp3)"
  ]
 }
